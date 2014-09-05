@@ -14,4 +14,5 @@ What else would be useful?
 * Temp / Humidity sensors?  (Allows dew warning?)
 * Bluetooth connection option?
 * Serial port option?
+* Support for GoTo systems like StellarCat
 * Lower cost COGS.  Teensy 3.1 is $20 and WiFi module is $30-35
