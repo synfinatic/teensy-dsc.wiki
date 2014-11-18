@@ -29,6 +29,6 @@ The parts which are not required are if you wish to power it via a 12V using a s
  
 ### Ordering
  
- I haven't decided yet if I will be selling completed kits.  I suppose some people might be afraid of soldering- especially the small capacitors, but really it's a pretty simple project.  I've made a [Sparkfun wish list](http://sfe.io/w99919) with most of the necessary components, but you'll still need to get a couple of capacitors and the MCP1825SOT-223-3 3.3V power regulator from somewhere like [Digikey](http://www.digikey.com).
+ I haven't decided yet if I will be selling completed kits.  I suppose some people might be afraid of soldering- especially the small capacitors, but really it's a pretty simple project.  I've made a [Sparkfun wish list](http://sfe.io/w99919) with most of the necessary components, but you'll still need to get a couple of capacitors and the MCP1825 SOT-223-3 3.3V power regulator from somewhere like [Digikey](http://www.digikey.com/product-detail/en/MCP1825S-3302E%2FDB/MCP1825S-3302E%2FDB-ND/1636103).
 
 
