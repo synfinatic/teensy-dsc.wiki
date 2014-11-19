@@ -37,13 +37,18 @@ flash and RAM which allows for more complex programs.
 > TeensyDSC uses "quadrature decoding", sometimes called "4x decoding"
 > to get the full resolution available from your encoder.  For example,
 > the popular US Digital S2-2500 has a CPS of 2500 and with quadrature
-> decoding has 10,000 "steps".  Since TeensyDSC uses a very fast CPU and 
-> interrupts instead of polling to read the encoders, you should have no
-> problem reading 50,000 or higher "step" encoders!
+> decoding has 10,000 "steps".  Since TeensyDSC uses the 
+> [Teensy Encoder Library](https://www.pjrc.com/teensy/td_libs_Encoder.htm://www.pjrc.com/teensy/td_libs_Encoder.html)
+> with hardware support, it should have no problem handling very
+> high resolution encoders.
 
-* Other then the encoders and TeensyDSC, what else will I need for a full digital setting circles setup?
-> You will need a computer, iPad or Android device running software like Sky Safari.
-> TeensyDSC doesn't have a database of objects to help you locate things.
+* Other then the encoders installed on my telescope and TeensyDSC, what else will I need for a full digital setting circles setup?
+> You will need a computer, iPad or Android device running software like 
+> [Sky Safari](http://www.skysafariastronomy.com/) or other astronomy
+> software capabile of talking to DSC's via TCP port.
+
+* What are the settings I should use in Sky Safari?
+> Use an "Orion Inteliscope" and connect to 10.0.0.1 on port 6040.
 
 * What other features do you have planned?
 > I would like to add serial ports for ASCOM for Goto/tracking, etc as 
@@ -94,3 +99,4 @@ flash and RAM which allows for more complex programs.
 > In theory, TeensyDSC can support Bluetooth using the XBee Bluetooth module 
 > and a small code change but I haven't tested that.  If that sounds interesting
 > to you, please let me know.
+
