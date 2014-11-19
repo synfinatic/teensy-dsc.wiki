@@ -33,6 +33,8 @@ The parts which are not required are if you wish to power it via a 12V using a
 standard 5.5mm/2.1mm barrel power plug.  Otherwise, you can power it via the 
 USB port using your computer or battery pack using only the "required" components.
 
+[View the BOM in Google Docs](https://docs.google.com/spreadsheets/d/1a7_2opiN1vhGUgxhHVnzchrYXOFebRz4V7wG2VkERFg/edit?usp=sharing)
+
 ### Notes
 
  * I recommend using female headers so you don't need to solder the Teensy 3.1 and 
