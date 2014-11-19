@@ -46,7 +46,7 @@ USB port using your computer or battery pack using only the "required" component
  * The XBEERX-VN is the Roving Networks RN171 XBee board.  You need to have 
      [firmware version 4.00 or later](http://www.curiousmarc.com/r2-touch-r2-d2-remote-control-iphone-app/setting-up-the-wifly-radio).
  * The PCB boards can be ordered from [OSH Park here](https://oshpark.com/shared_projects/AmBE9CQm) 
-     in quantities of 3 or individually by contacting me directly.
+     in quantities of 3.
  
 ### Ordering
 
@@ -55,6 +55,6 @@ people might be afraid of soldering- especially the small capacitors. If you
 wish to build your own TeensyDSC, I've created two shopping lists which should
 contain all the neccessary components for the v0.5.x boards:
 
- * [Digikey order](http://www.digikey.com/short/7jmhfc)
- * [SparkFun order](http://sfe.io/w99919)
- * [OshPark PCB](https://oshpark.com/shared_projects/AmBE9CQm) (minimum order of 3 boards)
+ * [Digikey order](http://www.digikey.com/short/7jmhfc) $15.00 + tax/shipping
+ * [SparkFun order](http://sfe.io/w99919) $60 + tax/shipping
+ * [OshPark PCB](https://oshpark.com/shared_projects/AmBE9CQm) $23 + tax
