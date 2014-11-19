@@ -1,4 +1,5 @@
 ## Simple-DSC v0.5.x
+
 The Simple-DSC is my first tested design which supports connecting 
 your computer, iPad or Android device to your telescopes encoders 
 over a WiFi connection for digital setting circles.  This allows 
@@ -33,6 +34,7 @@ standard 5.5mm/2.1mm barrel power plug.  Otherwise, you can power it via the
 USB port using your computer or battery pack using only the "required" components.
 
 ### Notes
+
  * I recommend using female headers so you don't need to solder the Teensy 3.1 and 
      RX-VN 171 WiFi boards to the PCB since they are relatively expensive and 
      should you ever wish to upgrade to a later TeensyDSC PCB design, this will
@@ -47,7 +49,7 @@ USB port using your computer or battery pack using only the "required" component
      in quantities of 3 or individually by contacting me directly.
  
 ### Ordering
- 
+
 I haven't decided yet if I will be selling completed kits.  I suppose some 
 people might be afraid of soldering- especially the small capacitors. If you 
 wish to build your own TeensyDSC, I've created two shopping lists which should
@@ -56,6 +58,3 @@ contain all the neccessary components for the v0.5.x boards:
  * [Digikey order](http://www.digikey.com/short/7jmhfc)
  * [SparkFun order](http://sfe.io/w99919)
  * [OshPark PCB](https://oshpark.com/shared_projects/AmBE9CQm) (minimum order of 3 boards)
-
-
-
