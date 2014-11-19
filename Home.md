@@ -42,7 +42,8 @@ flash and RAM which allows for more complex programs.
 > with hardware support, it should have no problem handling very
 > high resolution encoders.
 
-* Other then the encoders installed on my telescope and TeensyDSC, what else will I need for a full digital setting circles setup?
+* Other then the encoders installed on my telescope and TeensyDSC, what 
+  else will I need for a full digital setting circles setup?
 > You will need a computer, iPad or Android device running software like 
 > [Sky Safari](http://www.skysafariastronomy.com/) or other astronomy
 > software capabile of talking to DSC's via TCP port.
@@ -55,7 +56,8 @@ flash and RAM which allows for more complex programs.
 > well as integrated intelligent dew heater controls.  Unfortunately, 
 > my telescope doesn't have any goto/tracking functionality, so it will
 > be difficult for me to create the software since I have no means of testing.
-> For a full list of features, check out [the planned enhancements](https://github.com/synfinatic/teensy-dsc/labels/enhancement).
+> For a full list of features, check out 
+> [the planned enhancements](https://github.com/synfinatic/teensy-dsc/labels/enhancement).
 
 * Will these other features be supported in the v0.5.x PCB?
 > No.  The v0.5.x PCB is a proof of concept and only supports connecting
@@ -73,7 +75,8 @@ flash and RAM which allows for more complex programs.
 * How can I get a TeensyDSC?
 > Right now, you can order all the parts online from suppliers and assemble
 > it yourself.  In the future I will probably be selling fully assembled 
-> TeensyDSC units for a nominal fee.
+> TeensyDSC units for a nominal fee.  For more information, see the 
+> [Building your own Teensy DSC page](Building-your-own-Teensy-DSC).
 
 * I have an idea for a feature!
 > Great!  Please [open an issue](https://github.com/synfinatic/teensy-dsc/issues/new)
@@ -88,7 +91,7 @@ flash and RAM which allows for more complex programs.
 > Yes!
 
 * Are there instructions or a manual?
-> Not yet, but I'm working on it!
+> I've started working on one here: [v0.5.x Manual](Manual-0.5.x)
 
 * What WiFI mode(s) does TeensyDSC support?
 > Right now it only supports becoming an access point (AP).  In the future,
@@ -100,3 +103,6 @@ flash and RAM which allows for more complex programs.
 > and a small code change but I haven't tested that.  If that sounds interesting
 > to you, please let me know.
 
+* Can TeensyDSC support serial connections?
+> The next version of the board will have two RJ-11 serial ports for 
+> communication purposes.
