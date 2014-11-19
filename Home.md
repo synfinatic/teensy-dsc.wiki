@@ -1,7 +1,6 @@
 ## Other pages
  * [Build your own TeensyDSC v0.5.x](Building-your-own-Teensy-DSC)
  * [v0.5.x Manual](Manual-0.5.x)
- *
 
 ## Overview
 
