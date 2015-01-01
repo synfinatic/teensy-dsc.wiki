@@ -23,8 +23,7 @@ Sky Commander or Argo Navis.
      on the USB port so only use power sources which conform to the USB standard!
  * The XBEERX-VN is the Roving Networks RN171 XBee board.  You need to have 
      [firmware version 4.00 or later](http://www.curiousmarc.com/r2-touch-r2-d2-remote-control-iphone-app/setting-up-the-wifly-radio).
- * The PCB boards can be ordered from [OSH Park here](https://oshpark.com/shared_projects/AmBE9CQm) 
-     in quantities of 3.
+ * The PCB boards can be ordered from OSH Park only in quantities of 3.  Maybe someday I'll sell boards individually?
  
 ### Ordering
 
