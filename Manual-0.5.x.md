@@ -23,25 +23,24 @@
  * Tools->Serial Port->_Teensy3.1 USB Device Name_
 1. To compile & upload the code, select: File->Upload 
 
-### Initial Configuration
-
+### Verify Communication
 1. With the Teensy 3.1 board still connected to your computer, select: Tools->Serial Monitor
 1. A new window should pop up and you should see something like:
-`
-     WiFly Version: 4.00
-     Initializing CLI's...  OK!
-`
-
+````
+WiFly Version: 4.00
+Initializing CLI's...  OK!
+````
 If not, make sure your settings are "Carriage Return" and "9600 baud" and restart the serial monitor.
 
-1. Type: ? and press the "Send" button.  You should see something like:
-`
-     Q                      => get encoder values
-     R xxxx xxxx            => set encoder resolution
-     G                      => get encoder resolution
-     V                      => get TeensyDSC version
-     ?                      => Help
-     MODE [WIFI|CONFIG]     => change CLI mode
-`
+### Initial Configuration
+1. Type: **?** and press the "Send" button.  You should see something like:
+````
+Q                      => get encoder values
+R xxxx xxxx            => set encoder resolution
+G                      => get encoder resolution
+V                      => get TeensyDSC version
+?                      => Help
+MODE [WIFI|CONFIG]     => change CLI mode
+````
 
 ### Using Your TeensyDSC
