@@ -32,8 +32,16 @@ Initializing CLI's...  OK!
 ````
 If not, make sure your settings are "Carriage Return" and "9600 baud" and restart the serial monitor.
 
+### TeensyDSC Modes
+TeensyDSC has three different modes:
+ 1. **DSC** mode.  This is the default mode and runs as a digital setting circle adapter.
+ 1. **CONFIG** mode.  This mode allows you to change the TeensyDSC settings
+ 1. **WIFI** mode. This mode is useful for debugging the RN-XV WiFi adapter and allows you to talk to it directly.
+
+To change modes, type: **MODE _ModeName_ \<ENTER\>**
+
 ### Initial Configuration
-1. Type: **?** and press the "Send" button.  You should see something like:
+Type: **? \<ENTER\>**  You should see something like:
 ````
 Q                      => get encoder values
 R xxxx xxxx            => set encoder resolution
@@ -42,5 +50,60 @@ V                      => get TeensyDSC version
 ?                      => Help
 MODE [WIFI|CONFIG]     => change CLI mode
 ````
+
+Switch to config mode by typing: **MODE CONFIG \<ENTER\>**
+````
+OK
+````
+
+Get a list of configuration commands by typing: **? \<ENTER\>**
+````
+AP SAVE               => Save WiFi access point config
+AP SHOW               => Shows the WiFi configuration
+AP RESET              => Reset WiFi to factory defaults
+SET SSID <ssid>       => Set the WiFi SSID
+SET PASS <pass>       => Set the WiFi passphrase
+SET IP <x.x.x.x>      => Set the WiFi IP address
+SET MASK <x.x.x.x>    => Set the WiFi netmask
+SET CHAN <x>          => Set the WiFi channel [0-12]
+SET PORT <x>          => Set the TCP PORT [1-65535]
+SET RATE <x>          => Set the WiFi rate [0-15]
+SET TXP <x>           => Set the WiFi TX Power [0-12]
+SET AUTH [WPA2|OPEN]  => Enable WPA2-PSK or no security
+SET MODE [AP|CLIENT]  => Enable AP or client mode
+SET ALT xxxx          => set ALT encoder resolution
+SET AZ xxxx           => set AZ encoder resolution
+GET <OPTION>          => Get a config option
+GET IPA               => Get IP of WiFi AP
+GET ALL               => Get all saved EEPROM settings
+SAVE                  => Save settings to EEPROM
+RESET                 => Reset all EEPROM settings
+?                     => Help
+MODE [DSC|WIFI]       => Change CLI mode
+````
+
+Note: TeensyDSC has three different places for configuration:
+ 1. Teensy 3.1 RAM.  Running a _SET_ command modifies the changes in RAM.  If you power cycle the TeensyDSC then the settings will be lost unless they are saved in the EEPROM. 
+ 1. Teensy 3.1 EEPROM.  When the TeensyDSC is turned on, the settings in the EEPROM are loaded into RAM.  You can save the current RAM settings to the EEPROM via the **SAVE** command. 
+ 1. RN-XV (WiFi module) EEPROM.  The RN-XV has it's own EEPROM where its settings are saved.  If you make any changes to any of the networking settings, you'll need to run **AP SAVE** to apply the changes.
+
+|**Stored In**|RAM|Teensy EEPROM|WiFi EEPROM|
+|---|:-:|:-----------:|:---------:|
+|Encoders| X | X | |
+|Networking| X | X | X |
+
+|**Used**|RAM|Teensy EEPROM|WiFi EEPROM|
+|---|:-:|:-----------:|:---------:|
+|Encoders| X | X | |
+|Networking| | | X |
+
+
+ * _AP_ commands save/read the WiFi EEPROM settings
+ * _SET_ commands allow you to change a setting in RAM.
+ * _GET_ commands allow return the current RAM value of a setting.
+ * Be sure to use the **SAVE** command to save the settings to the EEPROM so that your settings will be reloaded the next time you turn on the TeensyDSC.
+ * The **RESET** returns the EEPROM settings to the factory defaults.
+
+
 
 ### Using Your TeensyDSC
