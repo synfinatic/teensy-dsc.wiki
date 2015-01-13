@@ -34,6 +34,6 @@ contain all the components for the v0.5.x boards:
 
  * [Digikey order](http://www.digikey.com/short/7jmhfc) $15.00 + tax/shipping
  * [SparkFun order](http://sfe.io/w99919) $60 + tax/shipping
- * [OshPark PCB](https://oshpark.com/shared_projects/xHntqnWH) $23 + tax
+ * [OshPark PCB](https://oshpark.com/shared_projects/JYD94Bw4) $23 + tax
 
 ![TeensyDSC 0.5.x Board](images/teensydsc-0.5.board.jpg)
