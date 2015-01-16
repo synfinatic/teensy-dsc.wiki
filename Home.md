@@ -106,3 +106,6 @@ flash and RAM which allows for more complex programs.
 * Can TeensyDSC support serial connections?
 > The next version of the board will have two RJ-11 serial ports for 
 > communication purposes.
+
+* What license is TeensyDSC released under?
+> Both the software and PCB design is licensed under the [GPLv3](http://www.gnu.org/copyleft/gpl.html)
