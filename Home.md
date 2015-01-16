@@ -2,7 +2,8 @@
  * [Build your own TeensyDSC v0.5.x](Building-your-own-Teensy-DSC)
  * [v0.5.x Manual](Manual-0.5.x)
  * [Release Notes](Release-Notes)
-
+ * [Hardware Connections](Hardware)
+ 
 ## Overview
 
 TeensyDSC is my project to add computer control to telescopes.  Right now
