@@ -20,3 +20,11 @@
  3. Channel A
  4. +5V Power
  5. Channel B
+ 
+### RJ9/RJ10 Encoder Pinout
+![image](images/rj10.png)
+
+ 1. Ground
+ 2. Channel A
+ 3. +5V Power
+ 4. Channel B
