@@ -24,7 +24,7 @@
 ### RJ9/RJ10 Encoder Pinout
 ![image](images/rj10.png)
 
- 1. Ground
- 2. Channel A
- 3. +5V Power
- 4. Channel B
+ 1. Channel B
+ 2. +5V Power
+ 3. Channel A
+ 4. Ground
