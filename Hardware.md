@@ -1,6 +1,8 @@
 ## Hardware Connections
+Whenever possible, I've tried to use industry standard pin outs to maximize compatibility with other systems.  **Before you attempt any connection, please verify your pin outs to ensure you don't damage your encoders, TeensyDSC or other equipment!**
 
 ### RJ45 Encoder Jack Pinout
+This is the RJ45 jack on the TeensyDSC for connecting to your two encoders.  This means you will use a simple Y cable to connect your encoders to the TeensyDSC.
 ![image](images/rj45.gif)
 
  1. Azimuth (or RA) Channel B Signal
@@ -20,7 +22,10 @@
  3. Channel A
  4. +5V Power
  5. Channel B
- 
+
+If you are interested in easily connecting your encoders to your DSC, I'd recommend using this  
+[S2 to RJ9 breakout board](https://oshpark.com/shared_projects/J4f5LNqy) which solders directly to the S2 encoders and has a RJ9 jack for easy connections.  It also makes it easy to disconnect the wires to the encoders when you break down your scope for transport.
+
 ### RJ9/RJ10 Encoder Pinout
 ![image](images/rj10.png)
 
@@ -28,3 +33,4 @@
  2. +5V Power
  3. Channel A
  4. Ground
+
