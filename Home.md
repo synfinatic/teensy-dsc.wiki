@@ -31,9 +31,17 @@ flash and RAM which allows for more complex programs.
 > you would like me to support, please let me know how it works.
 
 * What kind of encoders are supported?
-> TeensyDSC supports any 5V powered encoder such as the
+> TeensyDSC supports any 5V powered digital encoder such as the
 > [CUI AMT11](http://www.cui.com/product/resource/amt11.pdf) and 
-> [US Digital S2](http://www.usdigital.com/products/s2).
+> [US Digital S2](http://www.usdigital.com/products/s2).  Just about
+> every telescope (except Orion Inteliscope) that has encoders are supported.
+
+* Are Orion Inteliscope encoders supported?
+> Currently they are not because they use an [analog signal](http://maxwell.fief.org/intelliscope.html)
+> instead of digital.  Theoretically, it would be possible to add support for
+> them, but I don't have one of these encoders to do any development or
+> testing with.  I am interested in adding support, but would need to
+> get one of these encoders on the cheap.
 
 * What encoder resolution is supported?
 > TeensyDSC uses "quadrature decoding", sometimes called "4x decoding"
@@ -48,37 +56,41 @@ flash and RAM which allows for more complex programs.
   else will I need for a full digital setting circles setup?
 > You will need a computer, iPad or Android device running software like 
 > [Sky Safari](http://www.skysafariastronomy.com/) or other astronomy
-> software capabile of talking to DSC's via TCP port.
+> software capabile of talking to DSC's via TCP port.  You will also
+> need a cable connecting the encoders to the TeensyDSC.
 
 * What are the settings I should use in Sky Safari?
 > Use an "Orion Inteliscope" and connect to 10.0.0.1 on port 6040.
 
 * What other features do you have planned?
-> I would like to add serial ports for ASCOM for Goto/tracking, etc as 
-> well as integrated intelligent dew heater controls.  Unfortunately, 
+> I would like to add serial ports for ASCOM for Goto/tracking, etc as
+> well as integrated intelligent dew heater controls.  Unfortunately,
 > my telescope doesn't have any goto/tracking functionality, so it will
 > be difficult for me to create the software since I have no means of testing.
-> For a full list of features, check out 
+> For a full list of features, check out
 > [the planned enhancements](https://github.com/synfinatic/teensy-dsc/labels/enhancement).
 
 * Will these other features be supported in the v0.5.x PCB?
 > No.  The v0.5.x PCB is a proof of concept and only supports connecting
-> to the encoders and WiFi.  It doesn't support serial ports or dew heaters 
+> to the encoders and WiFi.  It doesn't support serial ports or dew heaters
 > or anything else like that.
 
 * How can I help?
-> If you can program or help design PCB's then let me know and I'm sure 
+> If you can program or help design PCB's then let me know and I'm sure
 > we can work out something!
 
 * I can't program or anything like that... can I help in other ways?
 > Yes!  I need people who are interested and willing to be testers- especially
 > for features I can't test on my own with my telescope.
 
-* How can I get a TeensyDSC?
-> Right now, you can order all the parts online from suppliers and assemble
-> it yourself.  In the future I will probably be selling fully assembled 
-> TeensyDSC units for a nominal fee.  For more information, see the 
+* Can I build my own TeensyDSC?
+> You can order all the parts online from suppliers and assemble
+> it yourself.  For more information, see the
 > [Building your own Teensy DSC page](Building-your-own-Teensy-DSC).
+
+* Do you sell TeensyDSC boards?
+* Yes!  I sell completed TeensyDSC boards with all the components soldered
+* on for a nominal fee.  Please contact me for current pricing info.
 
 * I have an idea for a feature!
 > Great!  Please [open an issue](https://github.com/synfinatic/teensy-dsc/issues/new)
