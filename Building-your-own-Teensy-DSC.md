@@ -23,17 +23,15 @@ Sky Commander or Argo Navis.
      on the USB port so only use power sources which conform to the USB standard!
  * The XBEERX-VN is the Roving Networks RN171 XBee board.  You need to have 
      [firmware version 4.00 or later](http://www.curiousmarc.com/r2-touch-r2-d2-remote-control-iphone-app/setting-up-the-wifly-radio).
- * The PCB boards can be ordered from OSH Park only in quantities of 3.  Maybe someday I'll sell boards individually?
+ * The PCB boards can be ordered from OSH Park only in quantities of 3 or can be ordered individually from me.
  
 ### Ordering
 
-I haven't decided yet if I will be selling completed kits.  I suppose some 
-people might be afraid of soldering- especially the small capacitors. If you 
-wish to build your own TeensyDSC, I've created some shopping lists which should
-contain all the components for the v0.5.x boards:
+TeensyDSC is open source and you're free to order the parts, solder everything together and then program the board yourself.  Or if you would like, you can order a pre-soldered and programmed board from me.  If you're interested in purchasing a board, please contact me.
 
+Here are all the parts you need to order:
  * [Digikey order](http://www.digikey.com/short/7jmhfc) $15.00 + tax/shipping
  * [SparkFun order](http://sfe.io/w99919) $60 + tax/shipping
- * [OshPark PCB](https://oshpark.com/shared_projects/JYD94Bw4) $23 + tax
+ * [OshPark PCB](https://oshpark.com/shared_projects/7gT5bHkX) $23 + tax
 
 ![TeensyDSC 0.5.x Board](images/teensydsc-0.5.board.jpg)
