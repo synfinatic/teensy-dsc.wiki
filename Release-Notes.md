@@ -1,3 +1,6 @@
+### v0.5.4
+- Increase drill hole size for OKI regulator pins
+
 ### v0.5.3
 - Trim PCB to fit in enclosure without cutting
 
