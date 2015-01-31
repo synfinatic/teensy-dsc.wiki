@@ -89,8 +89,8 @@ flash and RAM which allows for more complex programs.
 > [Building your own Teensy DSC page](Building-your-own-Teensy-DSC).
 
 * Do you sell TeensyDSC boards?
-* Yes!  I sell completed TeensyDSC boards with all the components soldered
-* on for a nominal fee.  Please contact me for current pricing info.
+> Yes!  I sell completed TeensyDSC boards with all the components soldered
+> on and pre-programmed for a nominal fee.  Please contact me for current pricing info.
 
 * I have an idea for a feature!
 > Great!  Please [open an issue](https://github.com/synfinatic/teensy-dsc/issues/new)
