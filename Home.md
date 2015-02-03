@@ -45,12 +45,16 @@ flash and RAM which allows for more complex programs.
 
 * What encoder resolution is supported?
 > TeensyDSC uses "quadrature decoding", sometimes called "4x decoding"
-> to get the full resolution available from your encoder.  For example,
-> the popular US Digital S2-2500 has a CPS of 2500 and with quadrature
+> to get the full resolution available from your encoder.  The higher the 
+> resolution, the more accurate the system will be.
+>
+> The popular US Digital S2-2500 has a CPS of 2500 and with quadrature
 > decoding has 10,000 "steps".  Since TeensyDSC uses the 
 > [Teensy Encoder Library](https://www.pjrc.com/teensy/td_libs_Encoder.htm://www.pjrc.com/teensy/td_libs_Encoder.html)
 > with hardware support, it should have no problem handling very
-> high resolution encoders.
+> high resolution encoders.  So far, I have successfully tested TeensyDSC with 
+> US Digital S2-10000 encoders which translates to 40,000 "steps" after quadrature
+> decoding!
 
 * Other then the encoders installed on my telescope and TeensyDSC, what 
   else will I need for a full digital setting circles setup?
