@@ -2,7 +2,7 @@
 
 ### Required Software
 1. First you should download the following software/libraries:
- * [Arduino IDE v1.0.5](http://arduino.cc/en/Main/Software) - Beta version is not yet supported!
+ * [Arduino IDE v1.6.x](http://arduino.cc/en/Main/Software) 
  * [Teensyduino](http://pjrc.com/teensy/td_download.html) - Teensy addon for the Arduino IDE
  * [TeensyDSC Software](https://github.com/synfinatic/teensy-dsc/archive/simple-dsc.zip)
  * [AnySerial](https://github.com/synfinatic/AnySerial/archive/master.zip) - Serial port abstraction layer for Arduino
@@ -26,6 +26,7 @@
 ### Verify Communication
 1. With the Teensy 3.1 board still connected to your computer, select: Tools->Serial Monitor
 1. A new window should pop up and you should see something like:
+
 ````
 WiFly Version: 4.00
 Initializing CLI's...  OK!
@@ -42,6 +43,7 @@ To change modes, type: **MODE _ModeName_ \<ENTER\>**
 
 ### Initial Configuration
 Type: **? \<ENTER\>**  You should see something like:
+
 ````
 Q                      => get encoder values
 R xxxx xxxx            => set encoder resolution
@@ -52,11 +54,13 @@ MODE [WIFI|CONFIG]     => change CLI mode
 ````
 
 Switch to config mode by typing: **MODE CONFIG \<ENTER\>**
+
 ````
 OK
 ````
 
 Get a list of configuration commands by typing: **? \<ENTER\>**
+
 ````
 AP SAVE               => Save WiFi access point config
 AP SHOW               => Shows the WiFi configuration
@@ -82,28 +86,11 @@ RESET                 => Reset all EEPROM settings
 MODE [DSC|WIFI]       => Change CLI mode
 ````
 
-Note: TeensyDSC has three different places for configuration:
- 1. Teensy 3.1 RAM.  Running a _SET_ command modifies the changes in RAM.  If you power cycle the TeensyDSC then the settings will be lost unless they are saved in the EEPROM. 
- 1. Teensy 3.1 EEPROM.  When the TeensyDSC is turned on, the settings in the EEPROM are loaded into RAM.  You can save the current RAM settings to the EEPROM via the **SAVE** command. 
- 1. RN-XV (WiFi module) EEPROM.  The RN-XV has it's own EEPROM where its settings are saved.  If you make any changes to any of the networking settings, you'll need to run **AP SAVE** to apply the changes.
 
-|**Stored In**|RAM|Teensy EEPROM|WiFi EEPROM|
-|---|:-:|:-----------:|:---------:|
-|Encoders| X | X | |
-|Networking| X | X | X |
+### Using Your TeensyDSC with SkySafari
+First, set the resolution of your encoders in TeensyDSC via the USB cable & Arduino software
 
-|**Used**|RAM|Teensy EEPROM|WiFi EEPROM|
-|---|:-:|:-----------:|:---------:|
-|Encoders| X | X | |
-|Networking| | | X |
+Then in SkySafari select:
 
-
- * _AP_ commands save/read the WiFi EEPROM settings
- * _SET_ commands allow you to change a setting in RAM.
- * _GET_ commands allow return the current RAM value of a setting.
- * Be sure to use the **SAVE** command to save the settings to the EEPROM so that your settings will be reloaded the next time you turn on the TeensyDSC.
- * The **RESET** returns the EEPROM settings to the factory defaults.
-
-
-
-### Using Your TeensyDSC
+  * Scope Type: Basic Encoder System
+  * For "Encoder Steps per Revolution" click "Get Automatically"
