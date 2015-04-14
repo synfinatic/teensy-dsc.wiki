@@ -15,23 +15,20 @@ If you ordered your TeensyDSC from me, I have already pre-programmed it with you
  5. Select: **Tools** -> **Port** -> *Teensy3.1 USB Device Name*
  6. Select: **Tools** -> **Serial Monitor**
  7. A new window should pop up and you should see something like:
-````
-WiFly Version: 4.00
-Initializing CLI's...  OK!
-````  If not, make sure your settings are "Carriage Return" and "9600 baud" and restart the serial monitor.
 
- 8. Enter the resolution of your encoders by typing the following line: 
- 
- ````
- Z XXXXX YYYYY
- ````
-Where **XXXXX** is the RA/Az resolution and **YYYYY** is the Dec/Alt resolution.  Both values should be *after* any pully system which might alter the native encoder resolution.  If your encoder turns backwards due to it's placement (common for the Alt encoder on dobs), specify a negative value.
+    ` WiFly Version: 4.00
+      Initializing CLI's...  OK!`
 
-Once you enter the encoder resolution, the TeensyDSC will respond with:
+    If not, make sure your settings are "Carriage Return" and "9600 baud" and restart the serial monitor.
+ 8. Enter the resolution of your encoders by typing the following line:
 
-````
-*
-````
+    ` Z XXXXX YYYYY`
+
+    Where **XXXXX** is the RA/Az resolution and **YYYYY** is the Dec/Alt resolution.  Both values should be *after* any pully system which might alter the native encoder resolution.  If your encoder turns backwards due to it's placement (common for the Alt encoder on dobs), specify a negative value.
+
+    Once you enter the encoder resolution, the TeensyDSC will respond with:
+
+    `    *`
 
 
 ### Powering the TeensyDSC in the Field
@@ -55,7 +52,7 @@ Any of the above solutions should be able to power your TeensyDSC and encoders a
 
 First, turn on your TeensyDSC.
 
-Then, connect your computer, iPad or other tablet to the **TeensyDSC** WiFi access point.  If you don't see the **TeensyDSC** WiFi access point, ensure the TeensyDSC is powered on and you are not too far away from it may not be strong enough to pass through walls.
+Then, connect your computer, iPad or other tablet to the **TeensyDSC** WiFi access point.  If you don't see the **TeensyDSC** WiFi access point, ensure the TeensyDSC is powered on and you are not too far away from it.  Also keep in mind that the WiFi signal may not be powerful enough to pass through walls.
 
 Then in SkySafari select:
 
@@ -65,7 +62,7 @@ Then in SkySafari select:
   * For "*Encoder Steps per Revolution*" click "*Get Automatically*"
   * Click "*Connect*"
  
-If your software does not support the *Basic Encoder System*, you should try BBox, Sky Wizard CTI or Orion Intelliscope.
+If your software does not support the *Basic Encoder System*, you should try BBox, Sky Wizard CTI or Orion Intelliscope.  Please note that not all of these protocols support automatically getting the encoder resolution, so you may need to enter it again in SkySafari, etc.
 
 Test your scope!  Ensure the cross hairs move in the correct direction with the scope and it moves at the correct rate.  If you see any problems here, fix the encoder resolution stored in the TeensyDSC.
 
