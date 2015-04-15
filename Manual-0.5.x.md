@@ -9,18 +9,20 @@ If you ordered your TeensyDSC from me, I have already pre-programmed it with you
     * [Arduino IDE v1.6.x](http://arduino.cc/en/Main/Software) 
     * [Teensyduino](http://pjrc.com/teensy/td_download.html) - Teensy addon for the Arduino IDE
  
- 2. Using a USB cable, connect your computer to the micro-USB port on the TeensyDSC board. Note that the micro-USB is the *smaller* USB connector on the board.
- 3. Start the Arduino IDE software
- 4. Select: **Tools** -> **Board** -> **Teensy 3.1**
- 5. Select: **Tools** -> **Port** -> *Teensy3.1 USB Device Name*
- 6. Select: **Tools** -> **Serial Monitor**
- 7. A new window should pop up and you should see something like:
+ 1. Using a USB cable, connect your computer to the micro-USB port on the TeensyDSC board. Note that the micro-USB is the *smaller* USB connector on the board.
+ 1. Start the Arduino IDE software
+ 1. Select: **Tools** -> **Board** -> **Teensy 3.1**
+ 1. Select: **Tools** -> **Port** -> *Teensy3.1 USB Device Name*
+ 1. Select: **Tools** -> **Serial Monitor**
+ 1. A new window should pop up and you should see something like:
 
-    ` WiFly Version: 4.00
-      Initializing CLI's...  OK!`
+    ````
+    WiFly Version: 4.00
+    Initializing CLI's...  OK!
+    ````
 
     If not, make sure your settings are "Carriage Return" and "9600 baud" and restart the serial monitor.
- 8. Enter the resolution of your encoders by typing the following line:
+ 1. Enter the resolution of your encoders by typing the following line:
 
     ` Z XXXXX YYYYY`
 
