@@ -17,8 +17,8 @@ Sky Commander or Argo Navis.
      RX-VN 171 WiFi boards to the PCB since they are relatively expensive and 
      should you ever wish to upgrade to a later TeensyDSC PCB design, this will
      save you money later on.
- * On the upper right side bottom of the Teensy 3.1 board, there is a trace that
-     you should cut to separate VIN from VUSB. [See here](images/teensy31b.jpg)
+ * ~~On the upper right side bottom of the Teensy 3.1 board, there is a trace that
+     you should cut to separate VIN from VUSB. [See here](images/teensy31b.jpg)~~
  * The PCB has reverse polarity protection on the 12V barrel jack, but not
      on the USB port so only use power sources which conform to the USB standard!
  * The XBEERX-VN is the Roving Networks RN171 XBee board.  You need to have 
