@@ -27,7 +27,8 @@ flash and RAM which allows for more complex programs.
 > Orion Inteliscope protocol.
 
 * Can you support other protocols other then the Orion Inteliscope?
-> Yes!  I plan to support other protocols.  If you have a protocol that
+> Yes!  I plan to support other protocols.  I've already added 
+> Basic Encoder System.  If you have a protocol that
 > you would like me to support, please let me know how it works.
 
 * What kind of encoders are supported?
@@ -39,7 +40,7 @@ flash and RAM which allows for more complex programs.
 * Are Orion Inteliscope encoders supported?
 > Currently they are not because they use an [analog signal](http://maxwell.fief.org/intelliscope.html)
 > instead of digital.  Theoretically, it would be possible to add support for
-> them, but I don't have one of these encoders to do any development or
+> them with an updated PCB, but I don't have one of these encoders to do any development or
 > testing with.  I am interested in adding support, but would need to
 > get one of these encoders on the cheap.
 
@@ -64,7 +65,7 @@ flash and RAM which allows for more complex programs.
 > need a cable connecting the encoders to the TeensyDSC.
 
 * What are the settings I should use in Sky Safari?
-> Use an "Orion Inteliscope" and connect to 10.0.0.1 on port 6040.
+> Use the "Basic Encoder System" and connect to 10.0.0.1 on port 4030.
 
 * What other features do you have planned?
 > I would like to add serial ports for ASCOM for Goto/tracking, etc as
@@ -98,7 +99,7 @@ flash and RAM which allows for more complex programs.
 
 * I have an idea for a feature!
 > Great!  Please [open an issue](https://github.com/synfinatic/teensy-dsc/issues/new)
-> so I can track it!
+> so I can track it.  Even better, feel free to submit a pull request!
 
 * I found a bug!  What should I do?
 > First, please [open an issue](https://github.com/synfinatic/teensy-dsc/issues/new)
@@ -122,8 +123,7 @@ flash and RAM which allows for more complex programs.
 > to you, please let me know.
 
 * Can TeensyDSC support serial connections?
-> The next version of the board will have two RJ-11 serial ports for 
-> communication purposes.
+> Not at this time.
 
 * What license is TeensyDSC released under?
 > Both the software and PCB design is licensed under the [GPLv3](http://www.gnu.org/copyleft/gpl.html)
